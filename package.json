@@ -1,0 +1,35 @@
+{
+  "name": "ai-minmax",
+  "private": true,
+  "version": "1.4.3",
+  "description": "AI MinMax — compact multi-account AI quota and reset tracker for Gemini, Claude, and ChatGPT",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "tauri dev",
+    "vite": "vite",
+    "build": "tsc -b && vite build",
+    "typecheck": "tsc -b --noEmit",
+    "tauri": "tauri",
+    "check": "pnpm typecheck && cargo test --locked --manifest-path src-tauri/Cargo.toml --lib"
+  },
+  "dependencies": {
+    "@tauri-apps/api": "^2.5.0",
+    "@tauri-apps/plugin-dialog": "^2.2.0",
+    "@tauri-apps/plugin-notification": "^2.2.0",
+    "@tauri-apps/plugin-opener": "^2.2.0",
+    "lucide-react": "^0.511.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "zustand": "^5.0.5"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.5.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@vitejs/plugin-react": "^4.4.1",
+    "puppeteer-core": "^24.10.0",
+    "typescript": "~5.8.3",
+    "vite": "^6.3.5"
+  }
+}
