@@ -1,7 +1,7 @@
 {
   "name": "ai-minmax",
   "private": true,
-  "version": "1.4.3",
+  "version": "1.4.5",
   "description": "AI MinMax — compact multi-account AI quota and reset tracker for Gemini, Claude, and ChatGPT",
   "license": "MIT",
   "type": "module",

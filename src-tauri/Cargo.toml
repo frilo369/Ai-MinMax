@@ -1,6 +1,6 @@
 [package]
 name = "ai-minmax"
-version = "1.4.3"
+version = "1.4.5"
 description = "AI MinMax — compact multi-account AI quota and reset tracker for Gemini, Claude, and ChatGPT"
 edition = "2021"
 publish = false

@@ -80,6 +80,10 @@ export function AccountCard({ account, isBestInGroup = false, compact = false }:
 
   const countdown5h = formatCountdown(account.reset5hAt, nowUnix, account.used5h);
   const countdownWk = formatCountdown(account.resetWeeklyAt, nowUnix, account.usedWeekly);
+  const weeklySeconds = (account.resetWeeklyAt ?? nowUnix) - nowUnix;
+  const weeklyFrame = weeklySeconds > 0 && weeklySeconds <= 48 * 3600
+    ? (weeklySeconds <= 24 * 3600 ? "red" : "orange")
+    : undefined;
 
   const partnerPct =
     account.provider === "gemini" && extra && typeof extra.partnerUsed5h === "number"
@@ -118,6 +122,7 @@ export function AccountCard({ account, isBestInGroup = false, compact = false }:
       className={`account-card ${compact ? "compact" : ""} ${justReset ? "just-reset" : ""} ${isBestInGroup ? "best-in-group" : ""} ${isActive ? "active-desktop" : ""}`}
       style={{ "--card-accent": accent } as React.CSSProperties}
       data-account-id={account.id}
+      data-weekly-frame={weeklyFrame}
     >
       <div className="card-header">
         <div className="card-identity">

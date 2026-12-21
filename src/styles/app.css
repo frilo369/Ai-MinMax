@@ -615,6 +615,17 @@ select:focus-visible {
   background: color-mix(in srgb, var(--card-accent) 6%, var(--bg-card));
 }
 
+.account-card[data-weekly-frame] {
+  --frame-color: #ff8500;
+  border-color: var(--frame-color);
+  box-shadow: inset 0 0 0 1px var(--frame-color),
+    0 0 10px color-mix(in srgb, var(--frame-color) 28%, transparent);
+}
+
+.account-card[data-weekly-frame="red"] {
+  --frame-color: #ff3038;
+}
+
 .card-header {
   display: flex;
   align-items: flex-start;
