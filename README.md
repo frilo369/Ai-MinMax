@@ -2,6 +2,8 @@
 
 See **which account has room left** and when its limits reset. Compare five-hour and weekly usage across Gemini, Claude and ChatGPT in one Windows dashboard.
 
+The dashboard needs quota data, but it never needs a saved token. [Windows DPAPI](src-tauri/src/crypto.rs) protects stored credentials. A [database test](src-tauri/src/db.rs#L985) checks what reaches the interface, and the [scheduler](src-tauri/src/scheduler.rs) keeps repeated checks from sounding the same reset twice.
+
 ![Remaining capacity and reset countdowns across three providers](gallery/dashboard-1.png)
 
 | Reset sounds and tray controls | Manual quota timer |
